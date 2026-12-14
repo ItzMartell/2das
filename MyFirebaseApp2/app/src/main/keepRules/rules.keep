@@ -1,7 +1,0 @@
-# Firebase (Realtime Database y Firestore) convierte datos <-> objetos con reflexión.
-# Sin esto, R8 renombra los campos de Persona en release y los datos llegan vacíos.
--keep class com.example.myfirebaseapp.model.** { *; }
-
-# Crashlytics: conservar números de línea para que los stack traces sean legibles
--keepattributes SourceFile,LineNumberTable
--keep public class * extends java.lang.Exception
