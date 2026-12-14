@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "516693343915",
+    "firebase_url": "https://crud-segundas-default-rtdb.firebaseio.com",
+    "project_id": "crud-segundas",
+    "storage_bucket": "crud-segundas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516693343915:android:f4a8b285c0142c7b3301ee",
+        "android_client_info": {
+          "package_name": "com.example.unidad4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI2cWEDXpgoTIVTfmBgGlH7-jZXRgaOGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
